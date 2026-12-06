@@ -51,7 +51,7 @@ jobs:
 
       - name: Open issue if drift detected
         if: steps.check.outputs.found == 'true'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         env:
           DRIFT_DETAILS: ${{ steps.check.outputs.details }}
         with:
