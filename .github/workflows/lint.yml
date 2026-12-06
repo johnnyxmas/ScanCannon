@@ -11,7 +11,7 @@ jobs:
     name: shellcheck + bash syntax
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Bash syntax check (bash -n)
         run: bash -n scancannon.sh
@@ -33,7 +33,7 @@ jobs:
     name: bats test suite
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Pin bats-core rather than using the distro package, so the runner's
       # bats version can't silently drift out from under the tests.
